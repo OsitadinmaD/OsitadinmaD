@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @OsitadinmaD
 - 👀 I’m interested in mobile app development with flutter
-- 🌱 I’m currently learning flutter dart
-- 💞️ I’m looking to collaborate on building Mobile applications
+- 🌱 Crafting intelligent apps with Python & ML 🧠 
+- 💞️ I’m looking to collaborate 
 - 📫 How to reach me akindivine587@gmail.com
 - 😄 Pronouns: OSITADINMA
 - ⚡ Fun fact: BE THE CODE YOU WANT
