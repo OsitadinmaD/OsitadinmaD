@@ -1,12 +1,13 @@
-- 👋 Hi, I’m @OsitadinmaD
-- 👀 I’m interested in mobile app development with flutter
-- 🌱 Crafting intelligent apps with Python & ML 🧠 
-- 💞️ I’m looking to collaborate 
-- 📫 How to reach me akindivine587@gmail.com
-- 😄 Pronouns: OSITADINMA
-- ⚡ Fun fact: BE THE CODE YOU WANT
+# 👋 Welcome to The Dositadi Foundation (@Dositadi)
 
-<!---
-OsitadinmaD/OsitadinmaD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Software Engineer | Perpetual Learner | Community Contributor**
+
+My mission is simple: To accelerate growth in Software Engineering by **building and sharing**. 
+This profile is the public chronicle of my journey, where I document the architectural lessons, 
+challenges, and clean code solutions I discover daily.
+
+---
+### 🛠️ Core Foundation (Tech Stack)
+| **Languages** | **Frameworks** | **Cloud & DevOps** |
+| :--- | :--- | :--- |
+| Python, JavaScript, Go, Rust | React, Vue.js, Node.js | AWS, Azure, Docker, CI/CD |
