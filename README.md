@@ -1,4 +1,4 @@
-# 👋 Welcome to The Dositadi Foundation (@Dositadi)
+# 👋 Welcome to The Dositadi (@Dositadi)
 
 **Software Engineer | Perpetual Learner | Community Contributor**
 
